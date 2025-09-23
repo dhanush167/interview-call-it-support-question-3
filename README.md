@@ -4,7 +4,7 @@ This project was bootstrapped with [Create React App](https://github.com/faceboo
 
 ```
 
-git clone https://github.com/kadawatha/call-it-support-question-3.git
+git clone https://github.com/dhanush167/call-it-support-question-3.git
 
 run npm install
 
